@@ -1,0 +1,42 @@
+{
+ "bot": "C:\\AstrBot\\data\\workspaces\\pre-config_FriendMessage_2507910660\\soccer\\_d_ace16_l2w1_k600_a850_A11_b1_d0.cpp",
+ "games_per_opp": 12,
+ "elapsed_s": 7.2,
+ "total": {
+  "w": 17,
+  "d": 4,
+  "l": 3,
+  "gf": 502,
+  "ga": 46,
+  "n": 24,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "cmp5#2",
+   "w": 12,
+   "d": 0,
+   "l": 0,
+   "gf": 445,
+   "ga": 0,
+   "n": 12,
+   "faults": 0,
+   "pts": 24,
+   "winrate": 1.0,
+   "gd": 445
+  },
+  {
+   "opp": "cmp5",
+   "w": 5,
+   "d": 4,
+   "l": 3,
+   "gf": 57,
+   "ga": 46,
+   "n": 12,
+   "faults": 0,
+   "pts": 14,
+   "winrate": 0.4166666666666667,
+   "gd": 11
+  }
+ ]
+}

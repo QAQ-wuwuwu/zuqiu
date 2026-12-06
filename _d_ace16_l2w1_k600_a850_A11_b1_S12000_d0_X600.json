@@ -1,0 +1,55 @@
+{
+ "bot": "C:\\AstrBot\\data\\workspaces\\pre-config_FriendMessage_2507910660\\soccer\\_d_ace16_l2w1_k600_a850_A11_b1_S12000_d0_X600.cpp",
+ "games_per_opp": 48,
+ "elapsed_s": 24.4,
+ "total": {
+  "w": 105,
+  "d": 9,
+  "l": 30,
+  "gf": 1044,
+  "ga": 684,
+  "n": 144,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "base_pro",
+   "w": 48,
+   "d": 0,
+   "l": 0,
+   "gf": 384,
+   "ga": 177,
+   "n": 48,
+   "faults": 0,
+   "pts": 96,
+   "winrate": 1.0,
+   "gd": 207
+  },
+  {
+   "opp": "sparring",
+   "w": 30,
+   "d": 6,
+   "l": 12,
+   "gf": 381,
+   "ga": 303,
+   "n": 48,
+   "faults": 0,
+   "pts": 66,
+   "winrate": 0.625,
+   "gd": 78
+  },
+  {
+   "opp": "base_ace",
+   "w": 27,
+   "d": 3,
+   "l": 18,
+   "gf": 279,
+   "ga": 204,
+   "n": 48,
+   "faults": 0,
+   "pts": 57,
+   "winrate": 0.5625,
+   "gd": 75
+  }
+ ]
+}

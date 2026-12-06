@@ -1,0 +1,94 @@
+{
+ "bot": "_t_ace16_l2w1_c1x48.cpp",
+ "games_per_opp": 16,
+ "elapsed_s": 16.6,
+ "total": {
+  "w": 33,
+  "d": 8,
+  "l": 55,
+  "gf": 436,
+  "ga": 527,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "baseline",
+   "w": 11,
+   "d": 1,
+   "l": 4,
+   "gf": 86,
+   "ga": 61,
+   "n": 16,
+   "faults": 0,
+   "pts": 23,
+   "winrate": 0.6875,
+   "gd": 25
+  },
+  {
+   "opp": "base_plan16",
+   "w": 11,
+   "d": 1,
+   "l": 4,
+   "gf": 86,
+   "ga": 61,
+   "n": 16,
+   "faults": 0,
+   "pts": 23,
+   "winrate": 0.6875,
+   "gd": 25
+  },
+  {
+   "opp": "base_ace",
+   "w": 7,
+   "d": 1,
+   "l": 8,
+   "gf": 56,
+   "ga": 76,
+   "n": 16,
+   "faults": 0,
+   "pts": 15,
+   "winrate": 0.4375,
+   "gd": -20
+  },
+  {
+   "opp": "base_pro",
+   "w": 2,
+   "d": 3,
+   "l": 11,
+   "gf": 72,
+   "ga": 87,
+   "n": 16,
+   "faults": 0,
+   "pts": 7,
+   "winrate": 0.125,
+   "gd": -15
+  },
+  {
+   "opp": "midfield",
+   "w": 2,
+   "d": 0,
+   "l": 14,
+   "gf": 67,
+   "ga": 115,
+   "n": 16,
+   "faults": 0,
+   "pts": 4,
+   "winrate": 0.125,
+   "gd": -48
+  },
+  {
+   "opp": "sparring",
+   "w": 0,
+   "d": 2,
+   "l": 14,
+   "gf": 69,
+   "ga": 127,
+   "n": 16,
+   "faults": 0,
+   "pts": 2,
+   "winrate": 0.0,
+   "gd": -58
+  }
+ ]
+}

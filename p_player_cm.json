@@ -1,0 +1,55 @@
+{
+ "bot": "player_cm.cpp",
+ "games_per_opp": 8,
+ "elapsed_s": 4.4,
+ "total": {
+  "w": 2,
+  "d": 4,
+  "l": 18,
+  "gf": 87,
+  "ga": 138,
+  "n": 24,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "_t_ace16_n32_p4_k1200",
+   "w": 2,
+   "d": 2,
+   "l": 4,
+   "gf": 32,
+   "ga": 35,
+   "n": 8,
+   "faults": 0,
+   "pts": 6,
+   "winrate": 0.25,
+   "gd": -3
+  },
+  {
+   "opp": "sparring",
+   "w": 0,
+   "d": 2,
+   "l": 6,
+   "gf": 36,
+   "ga": 67,
+   "n": 8,
+   "faults": 0,
+   "pts": 2,
+   "winrate": 0.0,
+   "gd": -31
+  },
+  {
+   "opp": "base_ace",
+   "w": 0,
+   "d": 0,
+   "l": 8,
+   "gf": 19,
+   "ga": 36,
+   "n": 8,
+   "faults": 0,
+   "pts": 0,
+   "winrate": 0.0,
+   "gd": -17
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "bot": "vw_w1.cpp",
+ "games_per_opp": 32,
+ "elapsed_s": 16.4,
+ "total": {
+  "w": 65,
+  "d": 4,
+  "l": 27,
+  "gf": 663,
+  "ga": 700,
+  "n": 96,
+  "faults": 6
+ },
+ "table": [
+  {
+   "opp": "base_pro",
+   "w": 26,
+   "d": 2,
+   "l": 4,
+   "gf": 228,
+   "ga": 178,
+   "n": 32,
+   "faults": 0,
+   "pts": 54,
+   "winrate": 0.8125,
+   "gd": 50
+  },
+  {
+   "opp": "base_ace",
+   "w": 22,
+   "d": 2,
+   "l": 8,
+   "gf": 210,
+   "ga": 176,
+   "n": 32,
+   "faults": 0,
+   "pts": 46,
+   "winrate": 0.6875,
+   "gd": 34
+  },
+  {
+   "opp": "sparring",
+   "w": 17,
+   "d": 0,
+   "l": 15,
+   "gf": 225,
+   "ga": 346,
+   "n": 32,
+   "faults": 6,
+   "pts": 34,
+   "winrate": 0.53125,
+   "gd": -121
+  }
+ ]
+}

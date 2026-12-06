@@ -1,0 +1,29 @@
+{
+ "bot": "C:\\AstrBot\\data\\workspaces\\pre-config_FriendMessage_2507910660\\soccer\\_d_ace16_l2w1_k600_a850_A11_b1_S12000_d0_l1_w0.cpp",
+ "games_per_opp": 96,
+ "elapsed_s": 21.7,
+ "total": {
+  "w": 84,
+  "d": 6,
+  "l": 6,
+  "gf": 738,
+  "ga": 534,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "sparring",
+   "w": 84,
+   "d": 6,
+   "l": 6,
+   "gf": 738,
+   "ga": 534,
+   "n": 96,
+   "faults": 0,
+   "pts": 174,
+   "winrate": 0.875,
+   "gd": 204
+  }
+ ]
+}

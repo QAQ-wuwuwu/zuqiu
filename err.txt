@@ -1,0 +1,55 @@
+﻿build 0.0s
+python : concurrent.futures.process._RemoteTraceback: 
+所在位置 行:1 字符: 75
++ ... fig_FriendMessage_2507910660\soccer; python bench.py cur 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (concurrent.futu...moteTraceback: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+"""
+Traceback (most recent call last):
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 264, in _process_
+worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 213, in _process_
+chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "C:\AstrBot\data\workspaces\pre-config_FriendMessage_2507910660\soccer\bench.py", line 61, in one
+    res = run_match(arena, team_a, team_b, seed=seed, steps=1200, step_ms=10)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\AstrBot\data\workspaces\pre-config_FriendMessage_2507910660\soccer\play.py", line 72, in run_match
+    na, ea = team_a
+    ^^^^^^
+ValueError: too many values to unpack (expected 2)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\AstrBot\data\workspaces\pre-config_FriendMessage_2507910660\soccer\bench.py", line 132, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\AstrBot\data\workspaces\pre-config_FriendMessage_2507910660\soccer\bench.py", line 92, in main
+    for r in ex.map(one, flat, chunksize=4):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 636, in _chain_fr
+om_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iter
+ator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_
+cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\瀛欓獜\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_resul
+t
+    raise self._exception
+ValueError: too many values to unpack (expected 2)

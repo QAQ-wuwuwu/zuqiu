@@ -1,0 +1,55 @@
+{
+ "bot": "build/t_bd400.exe",
+ "games_per_opp": 32,
+ "elapsed_s": 13.1,
+ "total": {
+  "w": 80,
+  "d": 8,
+  "l": 8,
+  "gf": 714,
+  "ga": 380,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "base_ace",
+   "w": 32,
+   "d": 0,
+   "l": 0,
+   "gf": 224,
+   "ga": 94,
+   "n": 32,
+   "faults": 0,
+   "pts": 64,
+   "winrate": 1.0,
+   "gd": 130
+  },
+  {
+   "opp": "base_pro",
+   "w": 32,
+   "d": 0,
+   "l": 0,
+   "gf": 270,
+   "ga": 92,
+   "n": 32,
+   "faults": 0,
+   "pts": 64,
+   "winrate": 1.0,
+   "gd": 178
+  },
+  {
+   "opp": "sparring",
+   "w": 16,
+   "d": 8,
+   "l": 8,
+   "gf": 220,
+   "ga": 194,
+   "n": 32,
+   "faults": 0,
+   "pts": 40,
+   "winrate": 0.5,
+   "gd": 26
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "bot": "pv_l2w1_k600.cpp",
+ "games_per_opp": 32,
+ "elapsed_s": 7.0,
+ "total": {
+  "w": 2,
+  "d": 0,
+  "l": 30,
+  "gf": 140,
+  "ga": 268,
+  "n": 32,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "sparring",
+   "w": 2,
+   "d": 0,
+   "l": 30,
+   "gf": 140,
+   "ga": 268,
+   "n": 32,
+   "faults": 0,
+   "pts": 4,
+   "winrate": 0.0625,
+   "gd": -128
+  }
+ ]
+}

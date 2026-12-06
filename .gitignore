@@ -1,0 +1,9 @@
+# 编译产物 / 临时目录 不入库
+*.exe
+*.obj
+*.o
+*.pyc
+__pycache__/
+build/
+logs/
+tmp_scan/

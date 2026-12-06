@@ -1,0 +1,55 @@
+{
+ "bot": "build/v_w1.exe",
+ "games_per_opp": 32,
+ "elapsed_s": 12.2,
+ "total": {
+  "w": 68,
+  "d": 4,
+  "l": 24,
+  "gf": 686,
+  "ga": 584,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "base_pro",
+   "w": 26,
+   "d": 2,
+   "l": 4,
+   "gf": 228,
+   "ga": 178,
+   "n": 32,
+   "faults": 0,
+   "pts": 54,
+   "winrate": 0.8125,
+   "gd": 50
+  },
+  {
+   "opp": "base_ace",
+   "w": 22,
+   "d": 2,
+   "l": 8,
+   "gf": 210,
+   "ga": 176,
+   "n": 32,
+   "faults": 0,
+   "pts": 46,
+   "winrate": 0.6875,
+   "gd": 34
+  },
+  {
+   "opp": "sparring",
+   "w": 20,
+   "d": 0,
+   "l": 12,
+   "gf": 248,
+   "ga": 230,
+   "n": 32,
+   "faults": 0,
+   "pts": 40,
+   "winrate": 0.625,
+   "gd": 18
+  }
+ ]
+}

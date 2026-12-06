@@ -1,0 +1,55 @@
+{
+ "bot": "build/t_ba60.exe",
+ "games_per_opp": 32,
+ "elapsed_s": 12.8,
+ "total": {
+  "w": 84,
+  "d": 6,
+  "l": 6,
+  "gf": 744,
+  "ga": 370,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "base_ace",
+   "w": 32,
+   "d": 0,
+   "l": 0,
+   "gf": 246,
+   "ga": 78,
+   "n": 32,
+   "faults": 0,
+   "pts": 64,
+   "winrate": 1.0,
+   "gd": 168
+  },
+  {
+   "opp": "base_pro",
+   "w": 30,
+   "d": 2,
+   "l": 0,
+   "gf": 256,
+   "ga": 112,
+   "n": 32,
+   "faults": 0,
+   "pts": 62,
+   "winrate": 0.9375,
+   "gd": 144
+  },
+  {
+   "opp": "sparring",
+   "w": 22,
+   "d": 4,
+   "l": 6,
+   "gf": 242,
+   "ga": 180,
+   "n": 32,
+   "faults": 0,
+   "pts": 48,
+   "winrate": 0.6875,
+   "gd": 62
+  }
+ ]
+}

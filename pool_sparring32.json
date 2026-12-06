@@ -1,0 +1,29 @@
+{
+ "bot": "player.cpp",
+ "games_per_opp": 32,
+ "elapsed_s": 5.9,
+ "total": {
+  "w": 4,
+  "d": 8,
+  "l": 20,
+  "gf": 147,
+  "ga": 216,
+  "n": 32,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "sparring",
+   "w": 4,
+   "d": 8,
+   "l": 20,
+   "gf": 147,
+   "ga": 216,
+   "n": 32,
+   "faults": 0,
+   "pts": 16,
+   "winrate": 0.125,
+   "gd": -69
+  }
+ ]
+}

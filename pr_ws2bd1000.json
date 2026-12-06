@@ -1,0 +1,55 @@
+{
+ "bot": "build/c_ws2bd1000.exe",
+ "games_per_opp": 32,
+ "elapsed_s": 12.5,
+ "total": {
+  "w": 88,
+  "d": 4,
+  "l": 4,
+  "gf": 668,
+  "ga": 328,
+  "n": 96,
+  "faults": 0
+ },
+ "table": [
+  {
+   "opp": "base_pro",
+   "w": 32,
+   "d": 0,
+   "l": 0,
+   "gf": 234,
+   "ga": 104,
+   "n": 32,
+   "faults": 0,
+   "pts": 64,
+   "winrate": 1.0,
+   "gd": 130
+  },
+  {
+   "opp": "base_ace",
+   "w": 32,
+   "d": 0,
+   "l": 0,
+   "gf": 222,
+   "ga": 72,
+   "n": 32,
+   "faults": 0,
+   "pts": 64,
+   "winrate": 1.0,
+   "gd": 150
+  },
+  {
+   "opp": "sparring",
+   "w": 24,
+   "d": 4,
+   "l": 4,
+   "gf": 212,
+   "ga": 152,
+   "n": 32,
+   "faults": 0,
+   "pts": 52,
+   "winrate": 0.75,
+   "gd": 60
+  }
+ ]
+}
